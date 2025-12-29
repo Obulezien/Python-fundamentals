@@ -12,7 +12,7 @@ print("5. Modulus")
 print("6. Percentage")
 print("7. To binary")
 
-choice = input("Enter choice (1/2/3/4/5): ")
+choice = input("Enter choice (1/2/3/4/5/6/7): ")
 
 if choice == "1":
     num2 = int(input("Enter second number: "))
