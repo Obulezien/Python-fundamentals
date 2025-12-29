@@ -33,5 +33,5 @@ elif choice == "5":
 elif choice == "6":
     print("Result:", num1/100 * num2)
 else:
-    print("Invalid choice")
+    print("Invalid choice. Try again!")
 
