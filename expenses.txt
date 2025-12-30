@@ -1,0 +1,3 @@
+2000,Food,Daily expense
+5000,Laundry,weekly expense
+2050,food,daily expense
