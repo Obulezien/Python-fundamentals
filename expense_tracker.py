@@ -1,7 +1,7 @@
 # Expense Tracker
 # Part of AI Mastery Journey
 
-FILENAME = "expenses.txt"
+FILENAME = "expenses_db.txt"
 
 def add_expense():
     amount = input("Enter expense amount: ")
