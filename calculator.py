@@ -1,7 +1,10 @@
 # Simple Calculator
 # Percentage operator has been added
 def main():
-    while True:
+    run()
+
+def run():
+     while True:
         print("Choose operation (or 'q' to quit):")        
         print("1. Add")
         print("2. Subtract")
@@ -11,8 +14,8 @@ def main():
         print("6. Percentage")
         print("7. To binary")
         print("8. Average")
-        
-        choice = input("Enter choice (1/2/3/4/5/6/7): ")
+                
+        choice = input("Enter choice (1/2/3/4/5/6/7/8): ")
 
         if choice == "1":
             print("***Addition***")
@@ -61,18 +64,21 @@ def main():
             break
         else:
             print("Invalid choice. Try again!")
-def cal_average():    
-    while True:
-        value = input("Enter score (or 'q' for result): ")
-        if value == "q":
-            result()
-        score.append(int(value))
-    
-score = []
-def result():
-    print("Scores: ",score)
-    print("Average score: ",sum(score)/len(score),"\n\n")
-    main()
+
+def enter_scores():
+        inputs = input("Enter comma-separated scores: ")
+        try:
+            arr = [int(n) for n in inputs.replace(" ",",").split(",")]
+            return arr
+        except ValueError:
+            print("Invalid number detected!")  
+            return []      
+
+def cal_average():
+    scores = enter_scores()
+    print("Scores: ",scores)
+    print("Average score: ",sum(scores)/len(scores),"\n\n")
+    run()
 
 
 
