@@ -41,6 +41,7 @@ else:
         
         file.write(f"Average score: {Avg_score}\n")
         file.write(f"Best student: {best_student["name"]}, with score: {best_student["score"]}")
+    print(f"Report written to {FILENAME}\n")
 
 
 
