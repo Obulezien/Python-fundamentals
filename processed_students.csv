@@ -1,0 +1,10 @@
+name,score,age,gender,status
+John,78,16,M,PASS
+Mary,45,17,F,FAIL
+David,90,16,M,PASS
+Emma,90,20,M,PASS
+Sarah,55,15,F,PASS
+James,30,18,M,FAIL
+Rita,88,17,F,PASS
+Ahmed,62,16,M,PASS
+Blessing,49,15,F,FAIL

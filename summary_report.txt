@@ -1,0 +1,10 @@
+STUDENT PERFORMANCE SUMMARY
+---------------------------------
+Average Score: 65.22222222222223
+Highest Score: 90
+Lowest Score: 30
+
+Top Student:
+ David -> 90
+Pass Count: 6
+Fail Count: 3
